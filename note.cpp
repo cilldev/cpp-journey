@@ -1,0 +1,2 @@
+cin // input
+cout // output
