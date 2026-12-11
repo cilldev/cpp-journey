@@ -1,2 +1,0 @@
-cin // input
-cout // output
