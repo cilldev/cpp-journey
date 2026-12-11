@@ -8,9 +8,9 @@ Progres belajar cpp dari nol
 - [ ] **Day 03:** Coming soon
 
 ## 📁 Struktur Folder
-- `day-01/` : Dasar (Hello World, Input/Output).
-- `day-02/` : Percabangan (Coming soon).
-- `day-03/` : (Coming soon)
+- [Day 01](./day-01/README.md) : Dasar C++
+- [Day 02](./day-02/README.md) : Percabangan (Coming soon).
+- [day-03] (Coming soon)
 
 ## 🛠️ Tools
 - Termux
